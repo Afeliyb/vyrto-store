@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vyrto Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    <!-- Balises pour Facebook, WhatsApp, Discord, etc. -->
+    <meta
+      property="og:title"
+      content="VYRTO-STORE • La boutique en ligne du future"
+    />
+    <meta
+      property="og:description"
+      content="Rechargez dans vos jeux et acheter vos Abonnements ! Meilleurs prix, paiement sécurisé et livraison en 2 minutes."
+    />
+    <meta property="og:url" content="https://VYRTO.netlify.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://imgur.com/d8WD5Ca.jpg" />
+    <!-- Remplacez par l'URL d'une image de 1200x630 pixels -->
+
+    <!-- Balises pour Twitter -->
+    <meta name="twitter:card" content="https://imgur.com/d8WD5Ca.jpg" />
+    <meta
+      name="twitter:title"
+      content="VYRTO-STORE • Recharge Free Fire Diamants & UC | Rapide & Sécurisé"
+    />
+    <meta
+      name="twitter:description"
+      content="Rechargez vos diamants Free Fire instantanément ! Meilleurs prix, paiement sécurisé et livraison en 2 minutes."
+    />
+    <meta name="twitter:image" content="https://imgur.com/d8WD5Ca.jpg" />
+    <!-- Meta pour l'ajout sur l'écran d'accueil -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="VYRTO STORE" />
+    <link rel="apple-touch-icon" href="images/preview.PNG" />
+
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="VYRTO STORE" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/preview.PNG"
+      sizes="192x192"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/preview.PNG"
+      sizes="512x512"
+    />
+  </head>
+  <!-- Google tag (gtag.js) -->
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-LJ6C1H0GH7"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-LJ6C1H0GH7");
+  </script>
+  <body>
+    <a href="index.html" class="btn-nav">Retour à l'accueil</a>
+    <div class="container">
+      <h1>💎 VYRTO-<span id="afeli">STORE</span></h1>
+
+      <div class="packs">
+        <div class="pack">
+          <img src="images/pack110.webp" alt="110 Diamants" />
+          <h3>110 Diamants</h3>
+          <p class="price">800 FCFA</p>
+          <input type="number" min="0" value="0" id="pack1" />
+        </div>
+
+        <div class="pack">
+          <img src="images/pack231.webp" alt="231 Diamants" />
+          <h3>231 Diamants</h3>
+          <p class="price">1700 FCFA</p>
+          <input type="number" min="0" value="0" id="pack2" />
+        </div>
+
+        <div class="pack">
+          <img src="images/pack583.webp" alt="583 Diamants" />
+          <h3>583 Diamants</h3>
+          <p class="price">3700 FCFA</p>
+          <input type="number" min="0" value="0" id="pack3" />
+        </div>
+
+        <div class="pack">
+          <img src="images/pack1188.webp" alt="1188 Diamants" />
+          <h3>1188 Diamants</h3>
+          <p class="price">6800 FCFA</p>
+          <input type="number" min="0" value="0" id="pack4" />
+        </div>
+
+        <div class="pack">
+          <img src="images/memberships.jpg" alt="Abonnement hebdomadaire" />
+          <h3>Weekly Membership</h3>
+          <p class="price">2000 FCFA</p>
+          <input type="number" min="0" value="0" id="pack4" />
+        </div>
+
+        <div class="pack">
+          <img src="images/monthlymembership.jpg" alt="Abonnement Mensuel" />
+          <h3>Monthly Membership</h3>
+          <p class="price">7900 FCFA</p>
+          <input type="number" min="0" value="0" id="pack4" />
+        </div>
+      </div>
+
+      <div class="total" id="total">Total : 0 FCFA</div>
+
+      <div class="input-group">
+        <label>ID Free Fire :</label>
+        <input
+          type="text"
+          id="playerId"
+          placeholder="Entrez votre ID Free Fire"
+        />
+      </div>
+
+      <button onclick="commander()">Commander sur WhatsApp</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3 class="footer-title">Notre Boutique</h3>
+        <p>Votre destination pour tous les jeux mobiles au meilleur prix.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3 class="footer-title">Liens Rapides</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="freefire.html">Free Fire</a></li>
+          <li><a href="index.html">Prix</a></li>
+          <li><a href="https://wa.me/24102915709">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3 class="footer-title">Contactez-nous</h3>
+        <p>Email: afelibienvenu.com</p>
+        <p>Tél: +241 62 91 57 09 <br />Tél: +228 97 44 75 63</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon">FB</a>
+          <a href="#" class="social-icon">IG</a>
+          <a href="#" class="social-icon">TW</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2021 Vyrto Store. Tous droits réservés.</p>
+    </div>
+  </footer>
+</html>

@@ -1,4 +1,4 @@
-const prix = [900, 1700, 3700, 7200];
+const prix = [800, 1700, 3700, 6800, 2200, 7900];
 const inputs = document.querySelectorAll('input[type="number"]');
 const totalDiv = document.getElementById("total");
 
@@ -26,6 +26,8 @@ function commander() {
             if (index === 1) message += `- ${qte} × 231 diamants%0A`;
             if (index === 2) message += `- ${qte} × 583 diamants%0A`;
             if (index === 3) message += `- ${qte} × 1188 diamants%0A`;
+            if (index === 4) message += `- ${qte} × Weekly Membership%0A`;
+            if (index === 5) message += `- ${qte} × Monthly Membership%0A`;
         }
     });
 
@@ -37,7 +39,7 @@ function commander() {
 
     message += `Total : ${total.toLocaleString()} FCFA%0A`;
     message += `Mon ID Free Fire : ${playerId}%0A`;
-    message += `Je vais envoyer la capture d'écran du paiement.`;
+    message += `Je vais envoyer la capture d'écran du paiement via moov money au +241 66177133 ou Airtel money au +241 77145925.  `;
 
     let numero = "24162915709"; // ton numéro sans +
     window.open(`https://wa.me/${numero}?text=${message}`, "_blank");
